@@ -1,0 +1,31 @@
+sample_id,audit_receipt_date_est_utc_minus_05,trigger,run_result,job_result,audit_log_and_artifact_metadata_match,intended_slot_attribution,comparator_offset_seconds,offset_basis,first_runner_image_provisioner_group_log_to_artifact_finalization_seconds_ms_truncated
+OBS-01,2026-11-25,schedule,success,success,yes,same-date provisional,4662,same-date pairing,5.393
+OBS-02,2026-11-26,schedule,success,success,yes,same-date provisional,4411,same-date pairing,6.036
+OBS-03,2026-11-27,schedule,success,success,yes,same-date provisional,4275,same-date pairing,5.198
+OBS-04,2026-11-28,schedule,success,success,yes,same-date provisional,3568,same-date pairing,6.297
+OBS-05,2026-11-29,schedule,success,success,yes,same-date provisional,3709,same-date pairing,5.057
+OBS-06,2026-11-30,schedule,success,success,yes,same-date provisional,4945,same-date pairing,6.287
+OBS-07,2026-12-01,schedule,success,success,yes,same-date provisional,8124,same-date pairing,7.181
+OBS-08,2026-12-02,schedule,success,success,yes,same-date provisional,8151,same-date pairing,6.459
+OBS-09,2026-12-03,schedule,success,success,yes,same-date provisional,9096,same-date pairing,7.629
+OBS-10,2026-12-04,schedule,success,success,yes,same-date provisional,4726,same-date pairing,5.431
+OBS-11,2026-12-05,schedule,success,success,yes,same-date provisional,3912,same-date pairing,6.064
+OBS-12,2026-12-06,schedule,success,success,yes,same-date provisional,3560,same-date pairing,5.9
+OBS-13,2026-12-07,schedule,success,success,yes,same-date provisional,4816,same-date pairing,5.803
+OBS-14,2026-12-08,schedule,success,success,yes,same-date provisional,4646,same-date pairing,5.343
+OBS-15,2026-12-09,schedule,success,success,yes,same-date provisional,6629,same-date pairing,6.505
+OBS-16,2026-12-10,schedule,success,success,yes,same-date provisional,6645,same-date pairing,6.494
+OBS-17,2026-12-11,schedule,success,success,yes,same-date provisional,6169,same-date pairing,6.779
+OBS-18,2026-12-12,schedule,success,success,yes,same-date provisional,4934,same-date pairing,5.552
+OBS-19,2026-12-13,schedule,success,success,yes,same-date provisional,4772,same-date pairing,5.678
+OBS-20,2026-12-14,schedule,success,success,yes,same-date provisional,7115,same-date pairing,10.949
+OBS-21,2026-12-16,schedule,success,success,yes,unresolved,62487,hypothetical previous date,6.555
+OBS-22,2026-12-16,schedule,success,success,yes,unresolved,30712,same-date provisional,6.126
+OBS-23,2026-12-17,schedule,success,success,yes,unresolved,18750,same-date provisional,6.459
+OBS-24,2026-12-18,schedule,success,success,yes,unresolved,17606,same-date provisional,5.409
+OBS-25,2026-12-19,schedule,success,success,yes,unresolved,15841,same-date provisional,8.73
+OBS-26,2026-12-20,schedule,success,success,yes,unresolved,16360,same-date provisional,7.074
+OBS-27,2026-12-21,schedule,success,success,yes,unresolved,30359,same-date provisional,5.912
+OBS-28,2026-12-22,schedule,success,success,yes,unresolved,23972,same-date provisional,6.224
+OBS-29,2026-12-23,schedule,success,success,yes,unresolved,22853,same-date provisional,7.303
+OBS-30,2026-12-24,schedule,success,success,yes,unresolved,22618,same-date provisional,6.532
